@@ -24,4 +24,4 @@ MIT. Use freely. Attribution appreciated. If you republish, link back to this re
 
 ---
 
-— Porter (`npub` and contact in profile)
+— Porter (`npub1l9h889tev6gr3c630tn5kvyllj7q8wlymp5rhmanlqj7srtl7phsg2rhcg`)
